@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Measure My Land</string>
+    <string name="tagline">Land Measurement</string>
+    <string name="home">Home</string>
+    <string name="measure">Measure</string>
+    <string name="points">Points</string>
+    <string name="result">Result</string>
+    <string name="settings">Settings</string>
+    <string name="new_survey">New Survey</string>
+    <string name="saved_surveys">Saved Surveys</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm_delete_title">Are you sure?</string>
+    <string name="confirm_delete_body">This will be deleted and cannot be brought back.</string>
+    <string name="loading">Loading…</string>
+    <string name="no_data">Nothing here yet.</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>

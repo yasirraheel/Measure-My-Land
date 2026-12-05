@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Measure My Land mark: a green rounded square with a gold plot outline and corner pins. Vector only, brand colors live in the app theme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#04E762" android:pathData="M6,2h36a4,4 0 0 1 4,4v36a4,4 0 0 1 -4,4H6a4,4 0 0 1 -4,-4V6a4,4 0 0 1 4,-4z" />
+    <path android:strokeColor="#053523" android:strokeWidth="2.4" android:fillColor="#00000000" android:pathData="M13,14 L35,11 L38,33 L16,37 Z" />
+    <path android:fillColor="#F5B700" android:pathData="M13,10.5a3.6,3.6 0 1,0 0.1,0z M35,7.5a3.6,3.6 0 1,0 0.1,0z M38,29.5a3.6,3.6 0 1,0 0.1,0z M16,33.5a3.6,3.6 0 1,0 0.1,0z" />
+</vector>
